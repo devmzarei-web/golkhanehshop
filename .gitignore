@@ -1,0 +1,10 @@
+# Agent & spec tooling (kept outside theme repo)
+.agents/
+.specify/
+specs/
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
