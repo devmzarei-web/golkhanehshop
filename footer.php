@@ -11,21 +11,27 @@
             $social_instagram = get_theme_mod('social_instagram', '#');
             $social_telegram  = get_theme_mod('social_telegram', '#');
             $social_whatsapp  = get_theme_mod('social_whatsapp', '#');
+            $social_rubika    = get_theme_mod('social_rubika', 'https://rubika.ir/golkhaneh_shop');
             ?>
             <div class="social-icons">
                 <?php if ($social_instagram) : ?>
                     <a href="<?php echo esc_url($social_instagram); ?>" aria-label="اینستاگرام گلخانه" target="_blank" rel="noopener noreferrer">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
                     </a>
                 <?php endif; ?>
                 <?php if ($social_telegram) : ?>
                     <a href="<?php echo esc_url($social_telegram); ?>" aria-label="تلگرام گلخانه" target="_blank" rel="noopener noreferrer">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
                     </a>
                 <?php endif; ?>
                 <?php if ($social_whatsapp) : ?>
                     <a href="<?php echo esc_url($social_whatsapp); ?>" aria-label="واتس‌اپ گلخانه" target="_blank" rel="noopener noreferrer">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                    </a>
+                <?php endif; ?>
+                <?php if ($social_rubika) : ?>
+                    <a href="<?php echo esc_url($social_rubika); ?>" aria-label="روبیکا گلخانه" target="_blank" rel="noopener noreferrer">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.25L20.44 7.125V16.875L12 21.75L3.56 16.875V7.125L12 2.25Z"></path><path d="M12 7.25L16.11 9.625V14.375L12 16.75L7.89 14.375V9.625L12 7.25Z"></path><path d="M7.89 9.625L12 12L16.11 9.625"></path><line x1="12" y1="12" x2="12" y2="16.75"></line></svg>
                     </a>
                 <?php endif; ?>
             </div>

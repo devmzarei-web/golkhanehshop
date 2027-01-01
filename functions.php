@@ -429,6 +429,9 @@ function golkhane_customize_register( $wp_customize ) {
     $wp_customize->add_setting( 'social_whatsapp', array( 'default' => '#', 'sanitize_callback' => 'esc_url_raw' ) );
     $wp_customize->add_control( 'social_whatsapp', array( 'label' => 'لینک واتس‌اپ', 'section' => 'golkhane_social_section', 'type' => 'url' ) );
 
+    $wp_customize->add_setting( 'social_rubika', array( 'default' => 'https://rubika.ir/golkhaneh_shop', 'sanitize_callback' => 'esc_url_raw' ) );
+    $wp_customize->add_control( 'social_rubika', array( 'label' => 'لینک روبیکا', 'section' => 'golkhane_social_section', 'type' => 'url' ) );
+
     $wp_customize->add_section( 'golkhane_bale_section', array( 'title' => 'اطلاع‌رسانی بله (Bale Bot)', 'priority' => 36 ) );
     $wp_customize->add_setting( 'bale_bot_token', array( 'default' => '93568967:H8HZAqpo4QqddujZFHUm-W02PuJpqL9sojg', 'sanitize_callback' => 'sanitize_text_field' ) );
     $wp_customize->add_control( 'bale_bot_token', array( 'label' => 'توکن ربات بله (Bot Token)', 'section' => 'golkhane_bale_section', 'type' => 'text' ) );
